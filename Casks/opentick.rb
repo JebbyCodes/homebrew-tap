@@ -1,9 +1,9 @@
 # The Homebrew Cask for OpenTick, as a TEMPLATE. Nothing here is a real release: the Publish / Homebrew workflow downloads the .dmg that a
-# release really contains, works out its SHA-256, and runs `node scripts/release/homebrew-cask.mjs` to fill in 0.10.4 and 17feb78324564ead76f4db7fc3f1a502de0bd5804d318f752ded267bd1ec94e8.
+# release really contains, works out its SHA-256, and runs `node scripts/release/homebrew-cask.mjs` to fill in 0.11.0 and 303fd7bac04c13e897fa8da893ca9317f42c5f1cc06beb79972db6e189b4269d.
 # The result is proposed as a pull request on JebbyCodes/homebrew-tap (Casks/opentick.rb). A checksum is never typed by hand.
 cask "opentick" do
-  version "0.10.4"
-  sha256 "17feb78324564ead76f4db7fc3f1a502de0bd5804d318f752ded267bd1ec94e8"
+  version "0.11.0"
+  sha256 "303fd7bac04c13e897fa8da893ca9317f42c5f1cc06beb79972db6e189b4269d"
 
   url "https://github.com/JebbyCodes/OpenTick/releases/download/v#{version}/OpenTick_#{version}_universal.dmg"
   name "OpenTick"
